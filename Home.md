@@ -4,3 +4,5 @@ National disaster alert and response system alerts users prior to any natural di
 
 
 <img src ="https://github.com/nasrin2211/wiki-practice/blob/main/Images/image2.webp" alt="app model" width="300" height="300">
+
+<img src="" alt="app model" width="300" height="300">
